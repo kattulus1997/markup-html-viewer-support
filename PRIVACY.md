@@ -24,4 +24,4 @@ Markup is a general-purpose productivity tool and is not directed to children un
 
 ## Changes and contact
 
-This policy may be updated when the app or its services change. For privacy questions, [open a support issue](https://github.com/kattulus1997/markup-html-viewer-support/issues/new).
+This policy may be updated when the app or its services change. For privacy questions, [open a support issue](https://github.com/GuilleZubikarai/markup-html-viewer-support/issues/new).
